@@ -1,7 +1,9 @@
-staticSites:
-  - name: n3kop-redteam
-    buildCommand: ""
-    publishPath: .
+services:
+  - type: web
+    name: n3kop-redteam
+    runtime: static
+    buildCommand: 'true'
+    staticPublishPath: ./
     routes:
       - type: rewrite
         source: /*
