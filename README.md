@@ -6,7 +6,7 @@
 <p align="center">Guía de referencia para operaciones de red team: metodología, Active Directory, cloud, toolbox y reporting.</p>
 
 <p align="center">
-  <img alt="status" src="https://img.shields.io/badge/estado-privado-12161f?style=flat-square">
+  <img alt="uso" src="https://img.shields.io/badge/uso-solo%20autorizado-12161f?style=flat-square">
   <img alt="license" src="https://img.shields.io/badge/licencia-MIT-00d9c8?style=flat-square">
   <img alt="secciones" src="https://img.shields.io/badge/secciones-15-00d9c8?style=flat-square">
 </p>
